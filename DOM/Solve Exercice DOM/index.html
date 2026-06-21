@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercices DOM</title>
+</head>
+<body>
+    <header id="entete">
+        <h1 id="titre-principal">Bienvenue sur mon site</h1>
+        <p class="sous-titre">Un site pour pratiquer le DOM</p>
+        <nav id="navigation">
+            <ul class="menu">
+                <li class="lien-menu"><a href="#accueil">Accueil</a></li>
+                <li class="lien-menu actif"><a href="#articles">Articles</a></li>
+                <li class="lien-menu"><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenu">
+        <section id="articles" class="section">
+            <h2>Nos articles</h2>
+            <article class="article" data-id="1" data-categorie="tech">
+                <h3 class="titre-article">Introduction au JavaScript</h3>
+                <p class="resume">JavaScript est un langage incontournable du web.</p>
+                <span class="auteur">Par Karim</span>
+                <span class="date">12/05/2026</span>
+            </article>
+            <article class="article" data-id="2" data-categorie="design">
+                <h3 class="titre-article">Les bases du CSS</h3>
+                <p class="resume">Apprendre à styliser des pages web facilement.</p>
+                <span class="auteur">Par Sara</span>
+                <span class="date">10/05/2026</span>
+            </article>
+            <article class="article" data-id="3" data-categorie="tech">
+                <h3 class="titre-article">Découvrir le DOM</h3>
+                <p class="resume">Le DOM permet d'interagir avec la page.</p>
+                <span class="auteur">Par Karim</span>
+                <span class="date">08/05/2026</span>
+            </article>
+            
+        </section>
+
+        <aside id="latérale">
+            <h2>Liens utiles</h2>
+            <ul id="liste-liens">
+                <li>Documentation</li>
+                <li>Tutoriels</li>
+                <li>Forum</li>
+                <li>Blog</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer id="pied">
+        <p class="copyright">© 2026 - Tous droits réservés</p>
+    </footer>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
